@@ -40,7 +40,7 @@ def main():
 
     predictions = model.predict(X_test)
     print(f"Mean Absolute Error: {mean_absolute_error(y_test, predictions):.2f} marks")
-    print(f"R² score: {r2_score(y_test, predictions):.3f}")
+    print(f"R2 score: {r2_score(y_test, predictions):.3f}")
 
     joblib.dump({"model": model, "features": FEATURES}, MODEL_PATH)
     print(f"Model saved to: {MODEL_PATH}")
